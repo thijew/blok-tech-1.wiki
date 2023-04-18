@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/blok-tech-1/wiki/concept)
+* [Ideas & Concept](https://github.com/blok-tech-1/wiki/concept.md)
 * [Target Audience](https://github.com/blok-tech-1/wiki/audience)
 * [Job Stories](https://github.com/blok-tech-1/wiki/story)
 * [Requirements](https://github.com/blok-tech-1/wiki/requirements)
