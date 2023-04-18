@@ -21,7 +21,6 @@ So the target audience is going to be the punk scene. The ages go from 16 to 70 
 - Being able to connect with each other and share music.
 - Liking an other users profile.
 
-
 ### 5 Job stories
 
 - When a new user enters my site, I want them to able to log in and create an account, so I can connect them with each other.
