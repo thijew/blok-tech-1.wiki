@@ -50,10 +50,13 @@ For my final job story:
 - Navigate the site easily.
 - Get motivated to order.
 
-#### Could haves
+#### Should haves
 
-- A log in feature
 - Save their form information for feature orders.
 - Displaying the reservation information for the client.
 - Close reservation form at 2 and open back up after 9 for the next day.
-- Be able to cancel the order
+- Be able to cancel the order.
+
+##### could haves
+
+- A log in feature.
