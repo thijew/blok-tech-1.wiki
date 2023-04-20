@@ -16,7 +16,7 @@ The main target audience of the restaurant is aged between 30 and 60 and a lot o
 
 - Most of the camping visitors are from amsterdam.
 - A lot of them are families.
-- Overall most of them are wealthy people. 
+- Overall most of them are wealthy people.
 
 ### Can you talk to a few members of your target audience to ask them what they think is important?
 
