@@ -1,6 +1,18 @@
 # Job Story
 
-Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
+## 5 job stories
 
-Methods that can be used for research:
-* https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+- When a new user enters my site, I want them to able to find the order form easily, so that I can know what they want to reserve.
+- When a user fills in the form, I want the user to be able to post the information, so that I can send them an confirmation email.
+- When a new user enters my site, I want them to be able to find some basic information about the company, so that the company doesn't get too many faq.
+- When a user fills in the form, I want the information to be stored so that, I can autofill it for them in future reservations.
+
+## Job story
+
+For my final job story:
+> When a new user enters my site, I want them to be able to fill in a form, with some basic information about themselves, the reservation time and the amount they want to reserve, so that I can send them a confirmation e-mail and show the data to the client.
+
+*Iterartions:*
+
+ 1. When a new user enters my site, I want them to able to find the order form easily, so that I can know what they want to reserve.
+

@@ -1,7 +1,22 @@
 # Requirements List
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+## Must haves
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+- Make a reservation by filling in a form with a name, phone number, amount of products and a time.
+- Find basic information about the company.
+- Define a specific time when they want to pick up the product.
+- Get an confirmation e-mail when the order is successful
+- Navigate the site easily.
+- Get motivated to order.
+
+### Should haves
+
+- Save their form information for feature orders.
+- Displaying the reservation information for the client.
+- Close reservation form at 2 and open back up after 9 for the next day.
+- Be able to cancel the order.
+
+#### could haves
+
+- A log in feature.
+- Sessions.
