@@ -24,6 +24,7 @@ I find these fonts fit quite well together they are both sans serif and fit the 
 I started a quick sketch on how the form should look like. After that I made a couple examples in Figma. 
 
 My first sketch:
+
 ![First sketch](./images/sketch-wireframe.jpg)
 
 My Figma designs:
