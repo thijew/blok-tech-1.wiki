@@ -1,5 +1,8 @@
+``` css
 <style> @import url("https://use.typekit.net/xts3voh.css");</style>
 <style> @import url("https://use.typekit.net/xts3voh.css");</style>
+```
+
 # Design
 
 ### Moodboard
@@ -15,4 +18,16 @@ As a paragraph font I picked
 <span style="color: #e1aa28; font-family: roboto, sans-serif; font-weight: 400; font-style:normal;"> Roboto regular.</span> 
 
 I find these fonts fit quite well together they are both sans serif and fit the minimalistic feel of the brand and website.
+
+### Wireframes
+
+I started a quick sketch on how the form should look like. After that I made a couple examples in Figma. 
+
+My first sketch:
+![First sketch](./images/sketch-wireframe.jpg)
+
+My Figma designs:
+
+![screen-1](./images/iPhone%20SE%20-%201.png)
+![screen-2](./images/iPhone%20SE%20-%202.png)
 
