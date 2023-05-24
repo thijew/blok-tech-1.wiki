@@ -4,7 +4,6 @@
 * [Job Stories](https://github.com/thijew/blok-tech-1/wiki/story)
 * [Requirements](https://github.com/thijew/blok-tech-1/wiki/requirements)
 * [Design & Styling](https://github.com/thijew/blok-tech-1/wiki/design)
-* [Interface](https://github.com/thijew/blok-tech-1/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/thijew/blok-tech-1/wiki/git)
@@ -23,6 +22,4 @@
 * [Client-side Component](https://github.com/thijew/blok-tech-1/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/thijew/blok-tech-1/wiki/feedback)
-* [Process](https://github.com/thijew/blok-tech-1/wiki/process)
 * [Resources](https://github.com/thijew/blok-tech-1/wiki/resources)
