@@ -9,12 +9,10 @@
 * [Version Control](https://github.com/thijew/blok-tech-1/wiki/git)
 * [Local Dev Environment](https://github.com/thijew/blok-tech-1/wiki/local)
 * [Linters and Standards](https://github.com/thijew/blok-tech-1/wiki/linters)
-* [Deployment](https://github.com/thijew/blok-tech-1/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/thijew/blok-tech-1/wiki/templating)
-* [Application structure](https://github.com/thijew/blok-tech-1/wiki/structure)
-* [Database structure](https://github.com/thijew/blok-tech-1/wiki/database)
+
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/thijew/blok-tech-1/wiki/enhancement)
