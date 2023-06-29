@@ -20,6 +20,7 @@ temperature_2m_max: "°C"
 temperature_2m_min: "°C"
 time: "iso8601"
 ```
+
 The data was actually pretty simple to understand and display in my front-end code. Except for the weathercodes I had to find out what weathercodes their were and which icon to display. I had to write a [JS Sript](https://github.com/thijew/blok-tech-1/blob/main/static/scripts/weather-code.js) to display the weathercodes as icons.
 
 This is what it looks like on the webpage:

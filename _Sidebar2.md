@@ -10,10 +10,6 @@
 * [Local Dev Environment](https://github.com/thijew/blok-tech-1/wiki/local)
 * [Linters and Standards](https://github.com/thijew/blok-tech-1/wiki/linters)
 
-## Server-side
-* [Templating engine](https://github.com/thijew/blok-tech-1/wiki/templating)
-
-
 ## Client-side
 * [Progressive Enhancement](https://github.com/thijew/blok-tech-1/wiki/enhancement)
 * [API's research](https://github.com/thijew/blok-tech-1/wiki/api)
