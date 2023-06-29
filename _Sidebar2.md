@@ -7,13 +7,11 @@
 
 ## Configuration
 * [Version Control](https://github.com/thijew/blok-tech-1/wiki/git)
-* [Local Dev Environment](https://github.com/thijew/blok-tech-1/wiki/local)
-* [Linters and Standards](https://github.com/thijew/blok-tech-1/wiki/linters)
+* [Linters and Temlates](https://github.com/thijew/blok-tech-1/wiki/linters)
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/thijew/blok-tech-1/wiki/enhancement)
 * [API's research](https://github.com/thijew/blok-tech-1/wiki/api)
-* [Client-side Component](https://github.com/thijew/blok-tech-1/wiki/component)
 
 ## Meta 
 * [Resources](https://github.com/thijew/blok-tech-1/wiki/resources)
