@@ -2,7 +2,9 @@
 
 ## Weather API
 
-To get the weather data for my admin page I had to use the following [weather api](/https://open-meteo.com/). I chose the weather API because it's really important for the owner to know what the weather will be like, because when it rains it is way less busy.
+To get the weather data for my admin page I used the following [weather api](/https://open-meteo.com/). I chose this weather API because it is a free API, no api key is needed to use this weather API, compared to the other weather API's who mostly use an API key. An API key is used to identify the identity of the person making the request this is used for gathering information and extra security. 
+
+The user sends a request to the API server, the API will gather information from a database or other services, the data will then get send to the client case, in my case in JSON format.
 
 This is what the json data will look like:
 
@@ -20,10 +22,68 @@ temperature_2m_max: "°C"
 temperature_2m_min: "°C"
 time: "iso8601"
 ```
+To get the API data I use the following code; 
 
-The data was actually pretty simple to understand and display in my front-end code. Except for the weathercodes I had to find out what weathercodes their were and which icon to display. I had to write a [JS Sript](https://github.com/thijew/blok-tech-1/blob/main/static/scripts/weather-code.js) to display the weathercodes as icons.
+```js
+    // Get the weather API
+    const url = "https://api.open-meteo.com/v1/forecast?latitude=52.56&longitude=4.61&daily=weathercode,temperature_2m_max,temperature_2m_min,rain_sum&timezone=Europe%2FBerlin"
+    let response = await fetch(url);
+    let weather = await response.json();
+
+    res.render('pages/admin', { weather, reservations, totalChickenReservations })
+```
+
+We fetch data from the API by specifing the URL where we want to get the data from. The URL contains a couple of paramaters so the API knows what data to send. Then we fetch the data by sending a GET request to the url. The data is then stored in the response variable we then parse the json data into the "weather" variable. We can now use the data in our website.
+
+I had some trouble displaying the weather icons, I had to figure out what each weathercode meant and match them with an icon. 
+For that I wrote a [JS Script](https://github.com/thijew/blok-tech-1/blob/main/static/scripts/weather-code.js)
 
 This is what it looks like on the webpage:
 
 ![weathercodes](./images/weather-api.png)
 
+### Comparison of Weather APIs
+
+1. **Open-Meteo**
+- **Pros:**
+  - No API key required.
+  - Free access with no rate limits.
+  - Provides detailed daily weather forecasts.
+- **Cons:**
+  - Limited historical data.
+
+    2. **OpenWeatherMap**
+- **Pros:**
+  - Very detailed weather information, including current, historical, and forecast weather.
+  - Wide range of services.
+- **Cons:**
+  - Requires API key.
+
+    3. **WeatherAPI**
+- **Pros:**
+  - Global coverage.
+  - Supports multiple languages.
+- **Cons:**
+  - Requires API key.
+
+
+    4. **Weatherbit**
+- **Pros:**
+  - Detailed data including historical weather.
+  - Easy to use.
+- **Cons:**
+  - Requires API key.
+
+### Why Choose Open-Meteo?
+
+- **Ease of Use:** No need for API keys.
+- **Cost:** Free access with no restrictions on usage.
+- **Functionality:** Provides all necessary weather information.
+
+### References
+
+- [OpenWeatherMap](https://openweathermap.org/)
+- [WeatherAPI](https://www.weatherapi.com/)
+- [Weatherbit](https://www.weatherbit.io/)
+- [Visual Crossing](https://www.visualcrossing.com/)
+- [Open-Meteo](https://open-meteo.com/)
