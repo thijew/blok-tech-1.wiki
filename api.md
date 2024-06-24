@@ -52,14 +52,14 @@ This is what it looks like on the webpage:
 - **Cons:**
   - Limited historical data.
 
-    2. **OpenWeatherMap**
+2. **OpenWeatherMap**
 - **Pros:**
   - Very detailed weather information, including current, historical, and forecast weather.
   - Wide range of services.
 - **Cons:**
   - Requires API key.
 
-    3. **WeatherAPI**
+3. **WeatherAPI**
 - **Pros:**
   - Global coverage.
   - Supports multiple languages.
@@ -67,14 +67,14 @@ This is what it looks like on the webpage:
   - Requires API key.
 
 
-    4. **Weatherbit**
+4. **Weatherbit**
 - **Pros:**
   - Detailed data including historical weather.
   - Easy to use.
 - **Cons:**
   - Requires API key.
 
-### Why Choose Open-Meteo?
+### Why Open-Meteo?
 
 - **Ease of Use:** No need for API keys.
 - **Cost:** Free access with no restrictions on usage.
