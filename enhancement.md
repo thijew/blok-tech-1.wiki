@@ -65,6 +65,23 @@ I also use progressive enhancement in the admin page;
 
 I use JS to turn the JSON weathercode into a weather icon. The page is perfectly usable without the JS but makes it a lot easier for the user to use.
 
+``` js
+// Get all the weather code icons
+const weatherCode = document.querySelectorAll('#weatherCode')
+
+// Loop through each weather code icon
+weatherCode.forEach((icon) => {
+    const weatherCodeIcon = parseInt(icon.textContent.trim())
+
+    // Add an icon based on the weather code
+    switch (weatherCodeIcon) {
+        case 0:
+            icon.innerHTML = '<img src="/images/wc-0.png" alt="Weather Icon">'
+            break
+                }
+})
+```
+
 ### Conclusion
 
-Progressive enhancement gives users the ability to always use the basic functionalities of a website and from the user experience will be improved. Users with more advanced browsers will have certain features while the website will still be usable for another user.
+Progressive enhancement gives users the ability to always use the basic functionalities of a website and from there, the user experience will be improved. Users with more advanced browsers will have certain features while the website will still be usable for users with less advanced browsers.
